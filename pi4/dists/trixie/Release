@@ -1,0 +1,20 @@
+Architectures: arm64
+Codename: trixie
+Components: main
+Date: Thu, 10 Dec 2026 23:56:00 +0000
+Description: Korin Linux pour Raspberry Pi 4
+Label: Korin Linux
+Origin: Korin Linux
+Suite: trixie
+MD5Sum:
+ 5d440079d29b81ad91989fd4d5877370             3959 main/binary-arm64/Packages
+ df509237a2e0a4eef7dda7f74f2c20c4             1758 main/binary-arm64/Packages.gz
+SHA1:
+ afe75b43be5c00c5741c7ce2ca839ab6bef70aa3             3959 main/binary-arm64/Packages
+ 15a2fba86758e9c53d94b7dcd266ef0415215db9             1758 main/binary-arm64/Packages.gz
+SHA256:
+ 38fa6bd39047e204cd7b38de129c84558161d2ed4bf384c700762de0d9fec3b1             3959 main/binary-arm64/Packages
+ 64949db3678c34009f4646a4475e8a37ed361fea9402fc388686f7581c602264             1758 main/binary-arm64/Packages.gz
+SHA512:
+ 15382ecc3a4cddff1c738af55ddccd377d09384702a2118c876c76b5ee7df2d602777b522c460dd488719a1e9a1fd169ea2314afa5dda744b855c8b3d04202c1             3959 main/binary-arm64/Packages
+ ba46ebf21284193c77da930930275a94d9b531b858a44b744d4dc1b88c821ff3c6691291884adf9cc8fdf9c9095aeb850e28458bf3a7d371b5c2cf2a17a700b7             1758 main/binary-arm64/Packages.gz

@@ -1,2 +1,7 @@
 * text=auto eol=lf
 *.deb binary
+# (signés et hachés : servis octet pour octet)
+*/dists/** -text
+*/pool/** -text
+*.asc -text
+catalog.ini -text

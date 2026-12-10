@@ -1,0 +1,79 @@
+Package: korin-arabesque
+Architecture: arm64
+Version: 1.0.0
+Priority: optional
+Section: sound
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 1032
+Depends: korin-ports-common (>= 1.0.0), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libwayland-client0
+Recommends: libmp3lame0
+Filename: pool/main/k/korin-arabesque/korin-arabesque_1.0.0_arm64.deb
+Size: 174412
+MD5sum: 7e2f2b5aa0b5fb8a1a0619b390ea68e9
+SHA1: c564f1f893d94a4a6263ba62a9131a8bd502a428
+SHA256: 7444fb65a51266fb6ac6891421f9ac864f0945895cbee35345c1aa5df15e6310
+SHA512: 8ea75bbef2f7ed126756a5fbf76a9617f01be98fc9d2a44437a3ab4df55b1e15fb14dd4e0f28601a6b2555c6bfc6f3f07934d3e8d618ed1372f7f1f02cd5f327
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Arabesque : composition algorithmique par fractales
+ Arabesque compose de la musique à partir d'une image : un tracé fractal
+ parcourt l'image et la couleur de chaque point devient une note. Une app de
+ Korin OS.
+
+Package: korin-claudecode
+Architecture: arm64
+Version: 2.0.0
+Priority: optional
+Section: devel
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 17656
+Depends: curl, ca-certificates, gnome-console | x-terminal-emulator, libegl1, libwayland-client0, libwayland-egl1, libxkbcommon0, libc6, libgcc-s1
+Recommends: zenity, xdg-utils
+Filename: pool/main/k/korin-claudecode/korin-claudecode_2.0.0_arm64.deb
+Size: 5035744
+MD5sum: be61a61535578c7b271a340e2330c134
+SHA1: 1b02b460a50a3486b561cef99af2bb7afd952a92
+SHA256: 316caff98cece0df1b2ea3a8dc02a30140e98fb34b821177d7edb46d46044fe8
+SHA512: 389e52c2a4d64629a9c2423b446790884ecfe4216a51da8031e34d8ca1a8672879c2f8a08479acad5852259e02e5d37539dc0d1aac022ade22015171c3c155c5
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Claude Code : l'agent de code d'Anthropic dans une fenêtre
+ Le frontal de Korin pour la CLI officielle claude : conversations, sessions,
+ worktrees. La CLI s'installe à la première ouverture.
+
+Package: korin-koton
+Architecture: arm64
+Version: 1.0.0
+Priority: optional
+Section: sound
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 2380
+Depends: korin-ports-common (>= 1.0.0), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libssl3t64, libstdc++6, libwayland-client0
+Recommends: libmp3lame0
+Filename: pool/main/k/korin-koton/korin-koton_1.0.0_arm64.deb
+Size: 513552
+MD5sum: 4524f92b1c7f19a0f4ee3ce33d08e2dc
+SHA1: 2f3d519bd2fea31c8ddff8ae65533f11b142baa3
+SHA256: 9a830d3172d791d5979bf367b51261a467eaa03838b35c611249ddd7135ba57d
+SHA512: 9e7a7977393da77ff8127172ddbeaceecb56ed89e9e35c1d33510e9b5d3371a7b4e20caf6546bfe69c86ffac3499c77d5af7bf88fff5e3cfc3366607a47eb55c
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Koton : studio de composition
+ On pose des blocs (accords, accompagnements, riffs, batterie, mélodies) sur
+ des pistes ; des générateurs écrivent les notes, joués sur une SoundFont. Une
+ app de Korin OS.
+
+Package: korin-ports-common
+Architecture: arm64
+Version: 1.0.0
+Priority: optional
+Section: misc
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 44
+Filename: pool/main/k/korin-ports-common/korin-ports-common_1.0.0_arm64.deb
+Size: 4960
+MD5sum: 9f1efe794b9a95388763a8b2dbbf1ba5
+SHA1: de5a58e46dd07ed263bd0301b76a9eb88aa812c1
+SHA256: 26cf160981d377b0ffc8ccb81a0a4b0cd4ae26b87b72d8ca35aa32145ef53edc
+SHA512: f7badf9c643ed7c67c80c65be2d473816843255921e688194656c565423dee2ef7a6fc0d76416d73e8b5fcb9440d70f2134bf60d03d13a822cba03ae0b65cf6c
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Fichiers communs des apps de Korin OS portées (langues)
+ Les traductions de Korin partagées par Arabesque et Koton.
+

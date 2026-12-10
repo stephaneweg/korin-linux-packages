@@ -8,11 +8,11 @@ Installed-Size: 1032
 Depends: korin-ports-common (>= 1.0.0), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libwayland-client0
 Recommends: libmp3lame0
 Filename: pool/main/k/korin-arabesque/korin-arabesque_1.0.0_arm64.deb
-Size: 174412
-MD5sum: 7e2f2b5aa0b5fb8a1a0619b390ea68e9
-SHA1: c564f1f893d94a4a6263ba62a9131a8bd502a428
-SHA256: 7444fb65a51266fb6ac6891421f9ac864f0945895cbee35345c1aa5df15e6310
-SHA512: 8ea75bbef2f7ed126756a5fbf76a9617f01be98fc9d2a44437a3ab4df55b1e15fb14dd4e0f28601a6b2555c6bfc6f3f07934d3e8d618ed1372f7f1f02cd5f327
+Size: 174480
+MD5sum: ed1663f2c61e722d3e6f091c15560f25
+SHA1: c8393cb47a315a72dacc59f0b55b1933861aed94
+SHA256: 96aa03568a12b18057aab33a4ac8761f35a92f74472ede0b163765c816218bef
+SHA512: cef4c41301cc550cd0eec072c590d1b69f39fbf9461779adc0ac87a71e1a9e768e85e20b42ff4cf36d9230920178b9f837027591a3c32d936129cdf7eae74101
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Arabesque : composition algorithmique par fractales
  Arabesque compose de la musique à partir d'une image : un tracé fractal
@@ -29,11 +29,11 @@ Installed-Size: 17656
 Depends: curl, ca-certificates, gnome-console | x-terminal-emulator, libegl1, libwayland-client0, libwayland-egl1, libxkbcommon0, libc6, libgcc-s1
 Recommends: zenity, xdg-utils
 Filename: pool/main/k/korin-claudecode/korin-claudecode_2.0.0_arm64.deb
-Size: 5035744
-MD5sum: be61a61535578c7b271a340e2330c134
-SHA1: 1b02b460a50a3486b561cef99af2bb7afd952a92
-SHA256: 316caff98cece0df1b2ea3a8dc02a30140e98fb34b821177d7edb46d46044fe8
-SHA512: 389e52c2a4d64629a9c2423b446790884ecfe4216a51da8031e34d8ca1a8672879c2f8a08479acad5852259e02e5d37539dc0d1aac022ade22015171c3c155c5
+Size: 5033256
+MD5sum: 53e0c8c24cdad0cad1b7b2fb840562d8
+SHA1: 95bc58caa10345b0be457bccad0124e626855091
+SHA256: fd0badbbb2d3eb7b11f305923d7b6ec31535d50d8f8ec5a00f41908b254d3a92
+SHA512: 356f036f9e8be9d8e31229fb5f0eb449849ceb0f7c6042340d085489a35fbdb7bf9d1231f4f2fcbf92d150f9b52b356a025b825769789ec4b3e9a5fffab2bb8c
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Claude Code : l'agent de code d'Anthropic dans une fenêtre
  Le frontal de Korin pour la CLI officielle claude : conversations, sessions,
@@ -49,11 +49,11 @@ Installed-Size: 2380
 Depends: korin-ports-common (>= 1.0.0), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libssl3t64, libstdc++6, libwayland-client0
 Recommends: libmp3lame0
 Filename: pool/main/k/korin-koton/korin-koton_1.0.0_arm64.deb
-Size: 513552
-MD5sum: 4524f92b1c7f19a0f4ee3ce33d08e2dc
-SHA1: 2f3d519bd2fea31c8ddff8ae65533f11b142baa3
-SHA256: 9a830d3172d791d5979bf367b51261a467eaa03838b35c611249ddd7135ba57d
-SHA512: 9e7a7977393da77ff8127172ddbeaceecb56ed89e9e35c1d33510e9b5d3371a7b4e20caf6546bfe69c86ffac3499c77d5af7bf88fff5e3cfc3366607a47eb55c
+Size: 513632
+MD5sum: b23da54c920b5d4555b825997d2f50c8
+SHA1: 9c5b1b6fe08b102a4ee3bbdcab59548ae68316e1
+SHA256: 3b8b914d9dd561a754070c918eec28d0b884f10c40d9953388d74bdaa4b65bb0
+SHA512: d278a6c54a85dbb237952928bd7e8b18aa3cdd81608cf4a7b1a0ebc3634fd5f67b53336371c05ce6214ffc3acb6f6a18b536ceb9128371e6f09cdaa5baaff1c8
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Koton : studio de composition
  On pose des blocs (accords, accompagnements, riffs, batterie, mélodies) sur
@@ -68,11 +68,11 @@ Section: misc
 Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
 Installed-Size: 44
 Filename: pool/main/k/korin-ports-common/korin-ports-common_1.0.0_arm64.deb
-Size: 4960
-MD5sum: 9f1efe794b9a95388763a8b2dbbf1ba5
-SHA1: de5a58e46dd07ed263bd0301b76a9eb88aa812c1
-SHA256: 26cf160981d377b0ffc8ccb81a0a4b0cd4ae26b87b72d8ca35aa32145ef53edc
-SHA512: f7badf9c643ed7c67c80c65be2d473816843255921e688194656c565423dee2ef7a6fc0d76416d73e8b5fcb9440d70f2134bf60d03d13a822cba03ae0b65cf6c
+Size: 4964
+MD5sum: 1ab3ac14d788af9c30f08f87aeab6218
+SHA1: 498a2734840b7e33513054f71f23fb29aa58cbbf
+SHA256: d7fa309abde2fbff662b0c4fe1ea072e4d863924ed7498796ac257194ff163c1
+SHA512: 4ba4ede084c1fc86d68c8a33f5b2e1bd8f2b034b656006207bf59683602957b788e1c6688b00009183bef46ac6be97a5e62d8b1eca96ece15e9d69377793632a
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Fichiers communs des apps de Korin OS portées (langues)
  Les traductions de Korin partagées par Arabesque et Koton.

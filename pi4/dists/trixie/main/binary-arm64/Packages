@@ -1,18 +1,18 @@
 Package: korin-arabesque
 Architecture: arm64
-Version: 1.0.0
+Version: 1.0.3
 Priority: optional
 Section: sound
 Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
 Installed-Size: 1032
-Depends: korin-ports-common (>= 1.0.0), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libwayland-client0
+Depends: korin-ports-common (>= 1.0.2), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libwayland-client0
 Recommends: libmp3lame0
-Filename: pool/main/k/korin-arabesque/korin-arabesque_1.0.0_arm64.deb
-Size: 174480
-MD5sum: ed1663f2c61e722d3e6f091c15560f25
-SHA1: c8393cb47a315a72dacc59f0b55b1933861aed94
-SHA256: 96aa03568a12b18057aab33a4ac8761f35a92f74472ede0b163765c816218bef
-SHA512: cef4c41301cc550cd0eec072c590d1b69f39fbf9461779adc0ac87a71e1a9e768e85e20b42ff4cf36d9230920178b9f837027591a3c32d936129cdf7eae74101
+Filename: pool/main/k/korin-arabesque/korin-arabesque_1.0.3_arm64.deb
+Size: 177692
+MD5sum: 215032c2805019e3a4f202539c056855
+SHA1: e4b1d8a821fa7bc63857a94b66911cd0ccd88d98
+SHA256: 0f242c2a2c66c0282febd48bb4f0fa4c86a4eac2880aa0672256f0462f4b1723
+SHA512: 1cad4f9dc03818472da1a8e4aa48119df76448a3b71927db76e06bc7c9f87f113ce2cbf02ad723ce22f9585a44de122167b623a7457b4a2556b2a951fcbd87b4
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Arabesque : composition algorithmique par fractales
  Arabesque compose de la musique à partir d'une image : un tracé fractal
@@ -39,41 +39,223 @@ Description: Claude Code : l'agent de code d'Anthropic dans une fenêtre
  Le frontal de Korin pour la CLI officielle claude : conversations, sessions,
  worktrees. La CLI s'installe à la première ouverture.
 
+Package: korin-gamelib
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 340
+Depends: korin-ports-common (>= 1.0.2), libc6, libcairo2, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libwayland-client0
+Recommends: korin-nesemu, korin-gbemu, korin-snesemu, korin-gbaemu, korin-ndsemu, korin-n3dsemu, korin-gcemu, korin-n64emu
+Filename: pool/main/k/korin-gamelib/korin-gamelib_1.0.2_arm64.deb
+Size: 83492
+MD5sum: 390f33c8c57f5b9f107619c0147331e2
+SHA1: 4e00692145bf135f1ba48212302f34946f44dbdb
+SHA256: d452c32237121f8be7d83270696ff38f0d405761b4b6131fcaf56ec82a398866
+SHA512: 21666f9531e0d22680846829e6f6cd60ff773cf003d8d87419fbd7b69671e346bd1e4e0aa08f74779e4866472193458dfb50acc039d2241c017123416394ec93
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Game Library : la bibliothèque de jeux de Korin OS
+ Les jeux de ~/Korin/roms et des dossiers ajoutés, rangés par console, avec
+ leur image ; un double-clic les lance avec leur émulateur. Clavier et
+ manettes comme sous Korin OS. Une app de Korin OS.
+
+Package: korin-gbaemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 164
+Depends: korin-ports-common (>= 1.0.2), libc6, libstdc++6
+Filename: pool/main/k/korin-gbaemu/korin-gbaemu_1.0.2_arm64.deb
+Size: 36552
+MD5sum: 1100f289fdde2231bb39f6b659b9341d
+SHA1: f7433237fff9bb02024110951cc2fbc088d1c47c
+SHA256: f7c4ee0f224a4922301964c935ae0ab473dc3bd39f4329812d9e0ed109e81157
+SHA512: 9d187b51fb136201e71d9384063b023bcae6699660e02d2409973d15bfcc6be45467d9f7933877b7e48b814fb73378372e53056eb5690f162b7fad7b140f4fed
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Game Boy Advance : Émulateur Game Boy Advance de Korin OS
+ Joue les jeux .gba, avec son, sauvegarde et BIOS de remplacement. Les
+ manettes et le clavier (Réglages › Manette) comme sous Korin OS. Une app de
+ Korin OS.
+
+Package: korin-gbemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 164
+Depends: korin-ports-common (>= 1.0.2), libc6, libstdc++6
+Filename: pool/main/k/korin-gbemu/korin-gbemu_1.0.2_arm64.deb
+Size: 24540
+MD5sum: 70af8ddd343377eae98d943de8815c46
+SHA1: 611e36b59eab7e80169b3fa948c40e648a77e409
+SHA256: c964cdd743ed0cf60c27bca0e1f35b08fc452df68276c2a6ff30ce3a9022d563
+SHA512: b7f98c88e715f842152fb29f68ff238fc6b37ec7ba33676a209e1a856260dd2ef82af102f6c6693343ca6131f855e05be0ee0bbc63d63da203a894f77166c5f9
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Game Boy : Émulateur Game Boy et Game Boy Color de Korin OS
+ Joue les jeux .gb et .gbc, avec son et sauvegarde. Les manettes et le clavier
+ (Réglages › Manette) comme sous Korin OS. Une app de Korin OS.
+
+Package: korin-gcemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 484
+Depends: korin-ports-common (>= 1.0.2), libc6, libstdc++6, libzstd1
+Filename: pool/main/k/korin-gcemu/korin-gcemu_1.0.2_arm64.deb
+Size: 152808
+MD5sum: 27316bd2b1e982b8c536d894a9efb5f9
+SHA1: 88e03f4561cd8ceabb5bc009d78ff0e775ddee7c
+SHA256: f5b81f0d65f1ac136c1425a5aa40146b60e1af3f32eaecf8989c09e017d24072
+SHA512: 2c05991df0e9b1e535a5cd339452b14ab6e1769c6f77ca503e74d56f40df83895737a99b8a9e1aea7aa2d1e1b658d4a066b9a08d1fd8e1bc6a6e1253df30743d
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: GameCube : Émulateur GameCube de Korin OS
+ Joue les disques .iso, .gcm, .rvz, .wia et les programmes .dol : le Gekko
+ recompilé vers AArch64, le GX par OpenGL ES 3 (Mesa) montré sans copie, sinon
+ le rendu logiciel. Les manettes et le clavier (Réglages › Manette) comme sous
+ Korin OS. Une app de Korin OS.
+
 Package: korin-koton
 Architecture: arm64
-Version: 1.0.0
+Version: 1.0.3
 Priority: optional
 Section: sound
 Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
 Installed-Size: 2380
-Depends: korin-ports-common (>= 1.0.0), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libssl3t64, libstdc++6, libwayland-client0
+Depends: korin-ports-common (>= 1.0.2), fluid-soundfont-gm, libc6, libcairo2, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libssl3t64, libstdc++6, libwayland-client0
 Recommends: libmp3lame0
-Filename: pool/main/k/korin-koton/korin-koton_1.0.0_arm64.deb
-Size: 513632
-MD5sum: b23da54c920b5d4555b825997d2f50c8
-SHA1: 9c5b1b6fe08b102a4ee3bbdcab59548ae68316e1
-SHA256: 3b8b914d9dd561a754070c918eec28d0b884f10c40d9953388d74bdaa4b65bb0
-SHA512: d278a6c54a85dbb237952928bd7e8b18aa3cdd81608cf4a7b1a0ebc3634fd5f67b53336371c05ce6214ffc3acb6f6a18b536ceb9128371e6f09cdaa5baaff1c8
+Filename: pool/main/k/korin-koton/korin-koton_1.0.3_arm64.deb
+Size: 516796
+MD5sum: 7be39ced87ca1592be446525cb588d9b
+SHA1: 4bb0b65248e6209908f4b6909af105783ce2e1d9
+SHA256: 8d7ec62367ef814f7d184e4fa30f0545b4268db1369dfd15def88d7adf737f2e
+SHA512: 229bb65bb2489fb805e87361471cc519ba2c2447c9eb3f1a9b2d88e648bcd93fba2eb6c9edbd1eed768a6f91efa33abbbcd97935a513d9359e462a6d1803528c
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Koton : studio de composition
  On pose des blocs (accords, accompagnements, riffs, batterie, mélodies) sur
  des pistes ; des générateurs écrivent les notes, joués sur une SoundFont. Une
  app de Korin OS.
 
+Package: korin-n3dsemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 704
+Depends: korin-ports-common (>= 1.0.2), libc6, libgcc-s1, libstdc++6
+Filename: pool/main/k/korin-n3dsemu/korin-n3dsemu_1.0.2_arm64.deb
+Size: 224216
+MD5sum: 968a656b0a8ad6f727b354d0deb66d1b
+SHA1: faea1541c69a0f28d3a3040dafc2fa1d04323c9f
+SHA256: eb6604291473af5a208cc0bee23327e1cc10f82fbda9f174751c1fb1d7701d38
+SHA512: 1c2e0c1aacfd60f229a35c5f9dad19ddd2db03abf898651edd97d86589a3588adb31341f805309c5ef74c6f36249bee1552dd977bcdf10ae5a68718337804e3b
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Nintendo 3DS : Émulateur Nintendo 3DS de Korin OS
+ Joue les jeux .3ds, .cci, .cxi et .3dsx : l'ARM11 recompilé vers AArch64, le
+ GPU par OpenGL ES 3 (Mesa), sinon le rendu logiciel. Les manettes et le
+ clavier (Réglages › Manette) comme sous Korin OS. Une app de Korin OS.
+
+Package: korin-n64emu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 228
+Depends: korin-ports-common (>= 1.0.2), libc6, libstdc++6
+Filename: pool/main/k/korin-n64emu/korin-n64emu_1.0.2_arm64.deb
+Size: 51684
+MD5sum: f4ed06fae87aa5076313be0cdfb22d2f
+SHA1: b6e0dd8394923d947400b4638f3277f5b73548ac
+SHA256: fe15669eebe88e8661118e018e3bbfcaa4ac272c45bbb77400f51d2f11e9f361
+SHA512: 9c3e0ee320f2651c21068afb3ecd3c44afadb020e8c68a67f1a7ce97a65ab68e835e250558cb6aea16059aa6a2139eb3d49283f9333531217a75ad14dd485ceb
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Nintendo 64 : Émulateur Nintendo 64 de Korin OS
+ Joue les ROM .z64, .n64 et .v64 : le R4300 recompilé vers AArch64, les images
+ par OpenGL ES 3 (Mesa), sinon le rendu logiciel. Les manettes et le clavier
+ (Réglages › Manette) comme sous Korin OS. Une app de Korin OS.
+
+Package: korin-ndsemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 292
+Depends: korin-ports-common (>= 1.0.2), libc6, libstdc++6
+Filename: pool/main/k/korin-ndsemu/korin-ndsemu_1.0.2_arm64.deb
+Size: 100804
+MD5sum: 2aa32003c2390a68b122eb4982141fb3
+SHA1: e918c7c1cff13e195681591e937d200c011034f7
+SHA256: 1dc5660247ddc669d3a1bd878caf4eb135036a0cb1be78ac0a5a2fe20d4e02a2
+SHA512: 5741017256d2f6d54fad9e444cff5162d8f86fdfdc7f5d16e8edd512128738e74a0b8759f12a8eefd52356337a2bc77e23a65fd200ffe5a9f62af7f1f4976e51
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Nintendo DS : Émulateur Nintendo DS de Korin OS
+ Joue les jeux .nds : les deux écrans, l'écran tactile à la souris, la 3D sur
+ un thread à elle, le recompilateur ARM vers AArch64. Les manettes et le
+ clavier (Réglages › Manette) comme sous Korin OS. Une app de Korin OS.
+
+Package: korin-nesemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 164
+Depends: korin-ports-common (>= 1.0.2), libc6
+Filename: pool/main/k/korin-nesemu/korin-nesemu_1.0.2_arm64.deb
+Size: 23208
+MD5sum: 82dbd8fb7a11f333e9cc1cebfb94456a
+SHA1: 59de44ec2a68b8aede3210fa8dd1b4317aaa70aa
+SHA256: 520643517d0799700ecf8555652a26c206bac217d53fcb124a67b9fbfff8c0f8
+SHA512: dd8369c232ecf3c4451376e7479faa07e0d6c4feb7177fd7308a85af780f1e458ffb5ebe3ac3c41c566469fd049607400406ab8aa055ce9695c4a8f5b5422b7e
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: NES : Émulateur NES (Nintendo Entertainment System) de Korin OS
+ Joue les ROM .nes (mappers 0 1 2 3 4 7 66), avec son et sauvegarde. Les
+ manettes et le clavier (Réglages › Manette) comme sous Korin OS. Une app de
+ Korin OS.
+
 Package: korin-ports-common
 Architecture: arm64
-Version: 1.0.0
+Version: 1.0.2
 Priority: optional
 Section: misc
 Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
-Installed-Size: 44
-Filename: pool/main/k/korin-ports-common/korin-ports-common_1.0.0_arm64.deb
-Size: 4964
-MD5sum: 1ab3ac14d788af9c30f08f87aeab6218
-SHA1: 498a2734840b7e33513054f71f23fb29aa58cbbf
-SHA256: d7fa309abde2fbff662b0c4fe1ea072e4d863924ed7498796ac257194ff163c1
-SHA512: 4ba4ede084c1fc86d68c8a33f5b2e1bd8f2b034b656006207bf59683602957b788e1c6688b00009183bef46ac6be97a5e62d8b1eca96ece15e9d69377793632a
+Installed-Size: 384
+Depends: libc6, libcairo2, libegl1, libfluidsynth3, libgcc-s1, libgdk-pixbuf-2.0-0, libgles2, libglib2.0-0t64, libgraphene-1.0-0, libgtk-4-1, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libwayland-client0, libwayland-egl1
+Filename: pool/main/k/korin-ports-common/korin-ports-common_1.0.2_arm64.deb
+Size: 104980
+MD5sum: 12c5950e33dbe27a9f7aa21f872f66a9
+SHA1: 30c9611a796adb21038b374dd607b3457f35f1b9
+SHA256: c22509a11000e7fd8087d8089a6fc9e54dca0f03251e26b96a7ba04f36b86b01
+SHA512: 753f03d2fcc11f98c3c14afe42e9c648570fc4a860825a193a09056ed8183b216600199f4be35dd2fb1700a0a2ae81f0e236d76c747f930148a1488848083f66
 Homepage: https://github.com/stephaneweg/korin-linux
-Description: Fichiers communs des apps de Korin OS portées (langues)
- Les traductions de Korin partagées par Arabesque et Koton.
+Description: Fichiers communs des apps de Korin OS portées (langues, EmuKit)
+ Les traductions de Korin partagées par les apps portées, et libkorin-emukit,
+ le socle des émulateurs (fenêtre, son, manettes).
+
+Package: korin-snesemu
+Architecture: arm64
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 228
+Depends: korin-ports-common (>= 1.0.2), libc6, libstdc++6
+Filename: pool/main/k/korin-snesemu/korin-snesemu_1.0.2_arm64.deb
+Size: 46152
+MD5sum: ed425638cb13500ba2d3304d90876e0f
+SHA1: da0209756e67f3b4fd72a8c0a2ba55674fbd0617
+SHA256: 7a6d8ddc89888e2a64cb957571b7c63b77e5b774a84ed5adb66b9cd6935f525f
+SHA512: 3f39d030b5b3eb0ec959e31aa3e6d7e7215a8ecd14d303316e0ec09e2911e5127a002e8188507e296a65ccb50efceb3f86be9e7897cd16d1ffd1f942716cd513
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Super Nintendo : Émulateur Super Nintendo de Korin OS
+ Joue les ROM .sfc et .smc, avec son et sauvegarde. Les manettes et le clavier
+ (Réglages › Manette) comme sous Korin OS. Une app de Korin OS.
 

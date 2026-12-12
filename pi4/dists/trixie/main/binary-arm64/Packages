@@ -41,18 +41,18 @@ Description: Claude Code : l'agent de code d'Anthropic dans une fenêtre
 
 Package: korin-desktop
 Architecture: arm64
-Version: 1.0.1
+Version: 1.0.2
 Priority: optional
 Section: x11
 Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
 Installed-Size: 9440
 Depends: wayfire, mako-notifier, libc6, libglib2.0-0t64, libgtk-4-1, libgtk4-layer-shell0, libjson-glib-1.0-0, libnm0, libwayland-client0
-Filename: pool/main/k/korin-desktop/korin-desktop_1.0.1_arm64.deb
-Size: 2288968
-MD5sum: 2ecdc2e8ad7c6ced560defc7bd84463d
-SHA1: 6cd4b18af89ab82b8f14e1a0abd652e5feeee1b2
-SHA256: 1cae474f3182bc7a9629e977fa3d8e32ba6b934e67d32aff22deb505914f34a4
-SHA512: cb9a89387a9a3f05dc0bd257b7da76fffd0b090c30143516f78699edb5745ac4ffb713a64d476e681f94221e0131170be80fbaa9859d30c415b86b5144944d61
+Filename: pool/main/k/korin-desktop/korin-desktop_1.0.2_arm64.deb
+Size: 2287956
+MD5sum: ad8a825293fff576ee3472c1858f2997
+SHA1: fcfc2667064b09a373bbed2e9262e2ce044cd0e5
+SHA256: 38ef22adc33d3ce8cf6c7499f867f20b40a5f14b524723331b771a0ffde2a93f
+SHA512: 849b276606e715a100f5e1babbeb665a03c7062f99611e1059cb18e9716a796e7cfe37183dff53eebea1eb8404c7f5f84dfa39b5bf92c2c0d3d95cfae13319ef
 Homepage: https://github.com/stephaneweg/korin-linux
 Description: Le bureau de Korin Linux : barre, vue d'ensemble, Réglages, thèmes
  La barre de menus, la vue d'ensemble (bureaux, dash, grille des apps) et son

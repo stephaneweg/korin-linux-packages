@@ -4,32 +4,32 @@ Hash: SHA512
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Sat, 12 Dec 2026 15:14:44 +0000
+Date: Sat, 12 Dec 2026 15:19:45 +0000
 Description: Korin Linux pour Raspberry Pi 4
 Label: Korin Linux
 Origin: Korin Linux
 Suite: trixie
 MD5Sum:
- 1ae48c648a67b51a3077c52a5195c337             1501 Release
- 9bfbbf2249b6ff34ef06414fdd34b7de            14006 main/binary-arm64/Packages
- 25a4d2e0592c0e57558d32978418ac14             4834 main/binary-arm64/Packages.gz
+ 95ae29ba42fd3b9abd8e592843f35e27             1501 Release
+ 012960a1a311355d60aceaa25ec61872            14006 main/binary-arm64/Packages
+ f020b70abb1477e6ffd08ee638d96abd             4827 main/binary-arm64/Packages.gz
 SHA1:
- 70f3335e5553f71089342da21eeaa5183d8f6ea4             1501 Release
- 89fcc5cc40ebd14280813daf21ff5c0aa7d8184c            14006 main/binary-arm64/Packages
- 41d2dbecbd8aa0ad72a776a321fc1286bc0356b7             4834 main/binary-arm64/Packages.gz
+ 39196e520d38729658061fbaa441618e5384ba19             1501 Release
+ 829021de97d125a4e1f91de763c9cbdb86974ea5            14006 main/binary-arm64/Packages
+ da192df6fe24e3a8b3eef0dc4e6cfad0c17836fa             4827 main/binary-arm64/Packages.gz
 SHA256:
- 92eacdf61f6766aa272ef197648af1c0167e8a09d4706eac751ad756a9232439             1501 Release
- 77b2ab6e79e33cf293a77d25601c15286eaaaea3d8ee70791b87dd945bd4fcb7            14006 main/binary-arm64/Packages
- 7a4e3dee4b9a3bfec904af548ef3141d9514457baf4d92563369ff084cdd13c2             4834 main/binary-arm64/Packages.gz
+ c20fd93f6296ff692e93ceb1d450b80f78ef3a959eadf04951a5b407072d2a50             1501 Release
+ e6537f844e89282e2bfbaa8f36da212d939438d4367d6531e11fe798ae318454            14006 main/binary-arm64/Packages
+ a691cd333981918ddfea316b81ca1380848cfcdea44bfd28030bf38d303dabf3             4827 main/binary-arm64/Packages.gz
 SHA512:
- c63a64606ed74b58c3f8bf9a2c8af5e8d271ced24cafc36291b444b7c798129b8501c15d289827aa7ba8837eb40d0010df31e2845a5fab8611553e5b292fb0f5             1501 Release
- 1788a28e12fee2f6c908ca8b177b845e8af203ca9dbff8150802d794d895379ebfe78260ce5a7b35de191ca27148c75aa320d08e8e00e77504279d8dc50b8524            14006 main/binary-arm64/Packages
- 84d1098f569c65ef4564f7fcdc6d8af129aa9ed9eb275f24b452c8fc3b7e5d8f66fe6a75bf98c196b652e5ad10ea4382f24e2ca2e17623bba7208b85ba742f77             4834 main/binary-arm64/Packages.gz
+ 51afed036f7efb81c595b2b1a7d8eb9dc61fbb597d6971cb36e2df52a05e3b37bb2911f246d7658cf415bc99b330e94fc17489d5b7f8ab6beefcf3c2cf14f52a             1501 Release
+ 9062ac7302e239ceb7554966a6b13b759acce494864defe3c387546357f8364d977c939dee912b865dad2e1f83da764ddce08f7215651be3597fcfd6a7ccfcee            14006 main/binary-arm64/Packages
+ 2ff93a6eee87822c9c4fdda0159627ef2d4e67ef7b07068412fb4ab18bf83e2b0bfae5c7f8f27638e33bed21678ea42eba47e75542594587bc40fffbd3134b4c             4827 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJsEARYKAEMWIQTjMQpG9KaOPrsl4QHmuSP+ga0ilQUCax1k5CUca29yaW4tbGlu
-dXhAdXNlcnMubm9yZXBseS5naXRodWIuY29tAAoJEOa5I/6BrSKVy9MBAOTKxmK6
-LOldkbm+jIebscIcSx2WJaCY3YQtO52iEKDqAQDdS7Omewg7dMVy6Ijwy3PB2VxU
-wKI7qCzf2C0IsdQWAA==
-=D0zz
+iJsEARYKAEMWIQTjMQpG9KaOPrsl4QHmuSP+ga0ilQUCax1mESUca29yaW4tbGlu
+dXhAdXNlcnMubm9yZXBseS5naXRodWIuY29tAAoJEOa5I/6BrSKVrMwA/Ayhks04
+1gpAQWYi2HjxV8GKYebzb6N7eS9DHJ5wr2/RAQCFCK3khL6CTZu2eyBjkYTwkM/0
+9yCaFSjEYdw75Be4DA==
+=vf54
 -----END PGP SIGNATURE-----

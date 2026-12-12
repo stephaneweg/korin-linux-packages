@@ -39,6 +39,28 @@ Description: Claude Code : l'agent de code d'Anthropic dans une fenêtre
  Le frontal de Korin pour la CLI officielle claude : conversations, sessions,
  worktrees. La CLI s'installe à la première ouverture.
 
+Package: korin-desktop
+Architecture: arm64
+Version: 1.0.1
+Priority: optional
+Section: x11
+Maintainer: Korin Linux <korin-linux@users.noreply.github.com>
+Installed-Size: 9440
+Depends: wayfire, mako-notifier, libc6, libglib2.0-0t64, libgtk-4-1, libgtk4-layer-shell0, libjson-glib-1.0-0, libnm0, libwayland-client0
+Filename: pool/main/k/korin-desktop/korin-desktop_1.0.1_arm64.deb
+Size: 2288968
+MD5sum: 2ecdc2e8ad7c6ced560defc7bd84463d
+SHA1: 6cd4b18af89ab82b8f14e1a0abd652e5feeee1b2
+SHA256: 1cae474f3182bc7a9629e977fa3d8e32ba6b934e67d32aff22deb505914f34a4
+SHA512: cb9a89387a9a3f05dc0bd257b7da76fffd0b090c30143516f78699edb5745ac4ffb713a64d476e681f94221e0131170be80fbaa9859d30c415b86b5144944d61
+Homepage: https://github.com/stephaneweg/korin-linux
+Description: Le bureau de Korin Linux : barre, vue d'ensemble, Réglages, thèmes
+ La barre de menus, la vue d'ensemble (bureaux, dash, grille des apps) et son
+ greffon de Wayfire, le fond d'écran, les Réglages, la Logithèque,
+ l'extinction, les thèmes et les icônes de Korin. Déjà dans l'image : le
+ paquet en apporte les mises à jour. Fermer puis rouvrir la session pour les
+ prendre.
+
 Package: korin-gamelib
 Architecture: arm64
 Version: 1.0.2

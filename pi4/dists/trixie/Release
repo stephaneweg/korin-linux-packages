@@ -1,24 +1,24 @@
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Sat, 12 Dec 2026 12:16:12 +0000
+Date: Sat, 12 Dec 2026 15:14:44 +0000
 Description: Korin Linux pour Raspberry Pi 4
 Label: Korin Linux
 Origin: Korin Linux
 Suite: trixie
 MD5Sum:
- 47a6fa9a03a5eb01be0b16df77629b0c             1501 Release
- 5db1847089808d7a5f09592eb9e2dd95            12867 main/binary-arm64/Packages
- c17e1be7db9be1c7d53ea1a426d0a114             4322 main/binary-arm64/Packages.gz
+ 1ae48c648a67b51a3077c52a5195c337             1501 Release
+ 9bfbbf2249b6ff34ef06414fdd34b7de            14006 main/binary-arm64/Packages
+ 25a4d2e0592c0e57558d32978418ac14             4834 main/binary-arm64/Packages.gz
 SHA1:
- 2cb74f5be9cd15bcafee0c542ca9075d48198c9e             1501 Release
- 593c2b79002784278c314b8ebe37d9f936ab0074            12867 main/binary-arm64/Packages
- e5e7e648d7c9b7fcf94baf8f7d29945a7f0483d3             4322 main/binary-arm64/Packages.gz
+ 70f3335e5553f71089342da21eeaa5183d8f6ea4             1501 Release
+ 89fcc5cc40ebd14280813daf21ff5c0aa7d8184c            14006 main/binary-arm64/Packages
+ 41d2dbecbd8aa0ad72a776a321fc1286bc0356b7             4834 main/binary-arm64/Packages.gz
 SHA256:
- 03e067e2ec3fb302de4e95a4d0593455e3e598cd8416ac901b4d981c1f729c29             1501 Release
- f2b10a274a372ced2f78ea97af5828bac5c639bf7aa58a9f581d29140afd679c            12867 main/binary-arm64/Packages
- ff57964a63d90e7d2f227f59d76d7332915622b64429c49d2d12d9fdd6152126             4322 main/binary-arm64/Packages.gz
+ 92eacdf61f6766aa272ef197648af1c0167e8a09d4706eac751ad756a9232439             1501 Release
+ 77b2ab6e79e33cf293a77d25601c15286eaaaea3d8ee70791b87dd945bd4fcb7            14006 main/binary-arm64/Packages
+ 7a4e3dee4b9a3bfec904af548ef3141d9514457baf4d92563369ff084cdd13c2             4834 main/binary-arm64/Packages.gz
 SHA512:
- a917be8c16db1143b318dd4913bc9b9721a1068a9a9fa1057bad11d81de47f053371984791e1a52e30cbcfb696654be87254cf3d4059c27bc164803faee0c49e             1501 Release
- a08a8d9883838af48dfd08a591e966b2db8208273104fa9df6ca265ecc84f662e7002000b2d6a9e9659ed14b3ab708c83d1b306485ce0c111fe78ef4122c294a            12867 main/binary-arm64/Packages
- 59afddffd27f2896399c84c95b6264fb2dc6d933d53d3f614513ac3e0880f1894b00d2862d8869ee88ef2923a6c8c9deb7d31394908cab802a3e4b2e37d6241f             4322 main/binary-arm64/Packages.gz
+ c63a64606ed74b58c3f8bf9a2c8af5e8d271ced24cafc36291b444b7c798129b8501c15d289827aa7ba8837eb40d0010df31e2845a5fab8611553e5b292fb0f5             1501 Release
+ 1788a28e12fee2f6c908ca8b177b845e8af203ca9dbff8150802d794d895379ebfe78260ce5a7b35de191ca27148c75aa320d08e8e00e77504279d8dc50b8524            14006 main/binary-arm64/Packages
+ 84d1098f569c65ef4564f7fcdc6d8af129aa9ed9eb275f24b452c8fc3b7e5d8f66fe6a75bf98c196b652e5ad10ea4382f24e2ca2e17623bba7208b85ba742f77             4834 main/binary-arm64/Packages.gz
